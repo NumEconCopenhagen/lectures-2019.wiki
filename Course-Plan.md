@@ -47,9 +47,9 @@
 
 ## Week 8:  Data Analysis Project
 
-**Lecture:** Work on your Data Analysis Project
+**Lecture:** Supervision on your data analysis project
 
-**Class:** Work on your Data Analysis Project
+**Class:** Work on your data analysis project
 
 ## Week 9: Algorithms: Searching and Sorting
 
@@ -61,7 +61,7 @@
 
 **Lecture:** You will learn about working with matrices and linear algebra (scipy.linalg), including solving systems of linear equations. You will learn to find roots of linear and non-linear equations both numerically (scipy.optimize) and symbolically (sympy).
 
-**Class**: Problem Set 6: Solving the Solow Model
+**Class**: Problem Set 6: Solving the Solow Model + feedback on your data analysis project
 
 ## Week 11: Algorithms: Numerical Optimization
 
@@ -79,10 +79,10 @@
 
 **Lecture:** Two guess lectures will introduce you to the programming languages R (given by RP) and MATLAB (given THJ).
 
-**Class:** Work on your Model Analysis Project
+**Class:** Work on your model analysis project
 
 ## Week 14: Further Perspectives: Julia
 
 **Lecture:** A guest lecture (given by ANJ) will introduce you to the (up-and-coming) programming language Julia.
 
-**Class**: Work on your Model Analysis Project
+**Class**: Feedback on your model analysis project
