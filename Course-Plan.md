@@ -33,13 +33,13 @@
 
 **Class:** Problem Set 2: Finding the Walras Equilibrium in a Multi-Agent Economy 
 
-## Week 6: Working with Data (AMN): Load/Save and Structure Data
+## Week 6: Working with Data: Load/Save and Structure Data
 
 **Lecture:** You will learn to load data from both offline (e.g. CSV or Excel) and online sources (e.g. DST or FRED). You will learn about pandas series and dataframes and how to structure and index your data. 
 
 **Class:** Problem Set 3: Loading and Combining Data from Denmark Statistics
 
-## Week 7: Working with Data (AMN): Basic Data Analysis
+## Week 7: Working with Data: Basic Data Analysis
 
 **Lecture:** You will learn how to work with you data and produce summary statistics (tables, historgrams, Lorenz curves etc.). You will learn to estimate simple statistical models on your data (linear regression) and see a *machine learning* example.
 
@@ -57,7 +57,7 @@
 
 **Class**: Problem Set 5: Writing Your Own Searching and Sorting Algorithms
 
-## Week 10: Algorithms: Solving Equations (Numerically and Symbolically)
+## Week 10: Algorithms: Solving Equations
 
 **Lecture:** You will learn about working with matrices and linear algebra (scipy.linalg), including solving systems of linear equations. You will learn to find roots of linear and non-linear equations both numerically (scipy.optimize) and symbolically (sympy).
 
@@ -77,12 +77,12 @@
 
 ## Week 13: Further Perspectives: R and MATLAB
 
-**Lecture:** Two guess lectures will introduce you to the programming languages R (given by RP) and MATLAB (given THJ).
+**Lecture:** Two guess lectures will introduce you to the programming languages R and MATLAB.
 
 **Class:** Work on your model analysis project
 
 ## Week 14: Further Perspectives: Julia
 
-**Lecture:** A guest lecture (given by ANJ) will introduce you to the (up-and-coming) programming language Julia.
+**Lecture:** A guest lecture will introduce you to the (up-and-coming) programming language Julia.
 
 **Class**: Feedback on your model analysis project
