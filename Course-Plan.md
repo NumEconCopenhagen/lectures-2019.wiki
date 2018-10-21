@@ -13,13 +13,13 @@
 
 **Lecture:** You will be given an in-depth introduction to the fundamentals of Python (objects, variables, operators, classes, methods, functions, conditionals, loops). You learn to discriminate between different types such as integers, floats, strings, lists, tuples and dictionaries, and determine whether they are subscriptable (slicable) and/or mutable. You will learn about referencing and the difference between views and copies. You will learn a tiny bit about floating point arithmetics.
 
-**Class:** Continue to work on DataCamp courses.
+**Class:** Continue to work on DataCamp courses
 
 ## Week 3: Fundamentals: Printing and Plotting
 
 **Lecture:** You will learn how solve simple numerical optimization problems (scipy.optimize) and report the results both in text (print) and in figures (matplotlib). You will learn how to save your results for later use (pickle).
 
-**Class:** Continue to work on DataCamp courses.
+**Class:** Continue to work on DataCamp courses
 
 ## Week 4: Fundamentals: Random Numbers and Simulation
 
