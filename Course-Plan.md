@@ -15,7 +15,7 @@
 
 **Class:** Continue to work on DataCamp courses
 
-## Week 3: Fundamentals: Printing and Plotting
+## Week 3: Fundamentals: Optimize, Printi and Plot
 
 **Lecture:** You will learn how solve simple numerical optimization problems (**scipy.optimize**) and report the results both in text (**print**) and in figures (**matplotlib**). You will learn how to save your results for later use (**pickle**).
 
