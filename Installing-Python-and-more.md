@@ -33,6 +33,9 @@ To follow this course you need:
     * Anaconda Extensions Pack
     * Python
 
+4. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> again
+5. Run "Python: Select Interpreter" chose the Anaconda distribution you installed above
+
 # Step 2: Git
 
 1. Go to [GitHub.com](https://github.com/) and sign up
