@@ -11,7 +11,7 @@
 
 ## Week 2: Fundamentals: Primitives
 
-**Lecture:** You will be given an in-depth introduction to the fundamentals of Python (objects, variables, operators, classes, methods, functions, conditionals, loops). You learn to discriminate between different types such as integers, floats, strings, lists, tuples and dictionaries, and determine whether they are subscriptable (slicable) and/or mutable. You will learn about referencing and the difference between views and copies. You will learn a tiny bit about floating point arithmetics.
+**Lecture:** You will be given an in-depth introduction to the **fundamentals of Python** (objects, variables, operators, classes, methods, functions, conditionals, loops). You learn to discriminate between different **types** such as integers, floats, strings, lists, tuples and dictionaries, and determine whether they are **subscriptable** (slicable) and/or **mutable**. You will learn about **referencing** and **copying**. You will learn a tiny bit about **floating point arithmetics**.
 
 **Class:** Continue to work on DataCamp courses
 
