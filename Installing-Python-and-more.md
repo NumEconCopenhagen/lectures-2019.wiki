@@ -18,8 +18,8 @@ To follow this course you need:
 * Run: jupyter notebook (this opens a browser window)
 * In the "Nbextensions" tab I have choosen:
 
-    * Collapsible Headings
-    * Codefolding
+    * Collapsible Headings 
+    * Codefolding (*can give problems with the gutter*, add delay in settings)
     * Move selected cell
     * Split Cells Notebook
     * Table of Contents(2)
