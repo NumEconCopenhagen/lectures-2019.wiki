@@ -35,7 +35,7 @@ To follow this course you need:
 
 4. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> again
 5. Run "Python: Select Interpreter" and choose the Anaconda distribution you installed above
-6. If on Windows: Run #Terminal: Select Default Shell" and choose "Command Prompt"
+6. If on Windows: Run "Terminal: Select Default Shell" and choose "Command Prompt"
 
 # Step 2: Git
 
