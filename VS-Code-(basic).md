@@ -8,7 +8,7 @@ Write Python files (.py) files in VSCode. Write Jupyter Notebooks (.ipynb) to te
 4. **Run Python code VSCode:** 
     * File: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> + Python: Run Python File in Terminal 
     * Line(s): <kbd>Shift</kbd>+<kbd>Enter</kbd> (interactive session launched)
-    * Debug: Add breakpoint (<kbd>F9</kbd>) + run debugger (<kbd>F5</kbd>) + step with <kbd>F11</kbd> (it also catched exceptions)
+    * Debug: Add breakpoint (<kbd>F9</kbd>) + run debugger (<kbd>F5</kbd>) + step with <kbd>F11</kbd> (it also catches exceptions + breakpoints can be conditional, right click on them)
 5. **Git in VSCode:** (it will ask you for credentials the first time)
 
     * **Clone:** Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> and run "Git:Clone" with desired repo
