@@ -23,6 +23,7 @@ Write Python files (.py) files in VSCode. Write Jupyter Notebooks (.ipynb) to te
 
     * Short cuts: <kbd>Ctrl</kbd>+<kbd>K</kbd>, <kbd>Ctrl</kbd>+<kbd>S</kbd>
     * New window: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd>
+    * Toggle window: <kbd>Ctrl</kbd>+<kbd>tab</kbd>
     * Toggle commment: <kbd>Ctrl</kbd>+<kbd>'</kbd>    
     * Move current line: <kbd>Alt</kbd> + <kbd>&uparrow;</kbd> / <kbd>&downarrow;</kbd>
     * Cut current line: <kbd>Ctrl</kbd>+<kbd>X</kbd>
